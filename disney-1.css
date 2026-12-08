@@ -1,0 +1,31 @@
+@charset "UTF-8";
+/* CSS Document */
+ 
+.headerBox 
+{
+	width:100%;
+	height:40px;
+	margin:0;
+	padding:5px 0;
+	background-color:black;
+}
+
+.headerBox h1 
+{
+	text-algin: center;
+	color: black;
+	font-weight: bold;
+	font-size: 16px;
+	margin:5px;
+}
+
+.bodyBox
+{
+width:100;	
+height:70px;
+margins:0;
+padding:0;
+background-color:black;	
+	
+	
+}
