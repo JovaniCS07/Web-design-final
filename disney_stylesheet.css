@@ -1,8 +1,118 @@
 @charset "UTF-8";
 /* CSS Document */
+/* Main website background */
+
 body {
-	background-color: cyan;
-	font-family: arial Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
-	
-    
+background-color: cyan;
+font-family: Arial, sans-serif;
+color: #222;
+margin: 0;
 }
+
+/* Website heading */
+
+.headerBox {
+background-color: white;
+text-align: center;
+padding: 25px;
+margin: 20px;
+border: 2px solid #333;
+}
+
+.headerBox h1 {
+color: #174b8a;
+}
+
+/* Main paragraph section */
+
+.bodyBox {
+background-color: white;
+max-width: 900px;
+margin: 20px auto;
+padding: 22px;
+border: 1px solid #777;
+line-height: 1.6;
+}
+
+/* Navigation menu */
+
+nav {
+text-align: center;
+margin: 20px;
+}
+
+nav a {
+display: inline-block;
+background-color: #174b8a;
+color: white;
+text-decoration: none;
+padding: 10px 16px;
+margin: 5px;
+border-radius: 4px;
+}
+
+/* Hover effect */
+
+nav a:hover {
+background-color: #0d315d;
+text-decoration: underline;
+}
+
+/* Content sections */
+
+h2 {
+color: #174b8a;
+}
+
+.contentBox {
+background-color: white;
+max-width: 900px;
+margin: 20px auto;
+padding: 22px;
+border: 1px solid #777;
+}
+
+/* Show and movie boxes */
+
+.showList {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+}
+
+.showItem {
+background-color: #e8f7ff;
+border: 1px solid #9bbdcc;
+padding: 14px;
+flex: 1 1 220px;
+}
+
+/* Footer */
+
+footer {
+background-color: #174b8a;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}
+
+footer a {
+color: white;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+.bodyBox, .contentBox {
+margin: 12px;
+padding: 15px;
+}
+
+nav a {
+padding: 8px 11px;
+}
+}
+
+
+    
