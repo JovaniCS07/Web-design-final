@@ -112,6 +112,14 @@ padding: 15px;
 nav a {
 padding: 8px 11px;
 }
+	
+	img{
+		max-width:100%;
+		height: auto;
+		display: block;
+		margin:15px auto;
+		
+	}
 }
 
 
