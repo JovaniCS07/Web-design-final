@@ -23,7 +23,7 @@ border: 2px solid #333;
 color: #174b8a;
 }
 
-/* Main paragraph section */
+
 
 .bodyBox {
 background-color: white;
@@ -34,7 +34,7 @@ border: 1px solid #777;
 line-height: 1.6;
 }
 
-/* Navigation menu */
+
 
 nav {
 text-align: center;
@@ -51,14 +51,14 @@ margin: 5px;
 border-radius: 4px;
 }
 
-/* Hover effect */
+
 
 nav a:hover {
 background-color: #0d315d;
 text-decoration: underline;
 }
 
-/* Content sections */
+
 
 h2 {
 color: #174b8a;
@@ -72,7 +72,7 @@ padding: 22px;
 border: 1px solid #777;
 }
 
-/* Show and movie boxes */
+
 
 .showList {
 display: flex;
