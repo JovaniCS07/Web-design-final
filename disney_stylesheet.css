@@ -23,6 +23,12 @@ border: 2px solid #333;
 color: #174b8a;
 }
 
+.disney-logo{
+	width:900px;
+	height: auto;
+	display: block;
+	margin: 20px auto;
+}
 
 
 .bodyBox {
